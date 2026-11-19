@@ -5,7 +5,7 @@
 
 ## Version
 
-5.5.0
+5.7.0
 
 ## Requirements
 
