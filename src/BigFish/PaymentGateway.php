@@ -26,7 +26,7 @@ class PaymentGateway
 	/**
 	 * Version
 	 */
-	const VERSION = '4.6.0';
+	const VERSION = '4.7.0';
 
 	/**
 	 * SDK Name
@@ -65,6 +65,7 @@ class PaymentGateway
 	const PROVIDER_REVOLUT = 'Revolut';
 	const PROVIDER_SAFERPAY = 'Saferpay';
 	const PROVIDER_STRIPE = 'Stripe';
+	const PROVIDER_TEYA = 'Teya';
 	const PROVIDER_WIRECARD_QPAY = 'QPAY';
 	const PROVIDER_RAIFFEISENUPC = 'RaiffeisenUPC';
 	const PROVIDER_VIVAWALLET = 'VivaWallet';
@@ -95,6 +96,7 @@ class PaymentGateway
 		PaymentGateway::PROVIDER_RAIFFEISENPAY,
 		PaymentGateway::PROVIDER_REVOLUT,
 		PaymentGateway::PROVIDER_OTP_SIMPLE_RTP,
+		PaymentGateway::PROVIDER_TEYA,
 	];
 
 	/**
